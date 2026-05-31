@@ -1,0 +1,6 @@
+{
+  "name": "MR TikTok",
+  "description": "A modern, professional short-video social media app with features like profile, search, upload, live streaming, notification, and admin panels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
